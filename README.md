@@ -1,6 +1,6 @@
 # Agent Skills
 
-Thirty-three skills for Claude. Sixteen I built and use every day. Nine cover business: numbers, offers, funnels, copy, sales, brand voice, naming and writing. Seven cover building products: UI design, usability, UX laws, landing pages, and reverse engineering. The other seventeen are design skills by other authors that I use alongside mine, credited below with their sources and licences.
+Thirty-four skills for Claude. Seventeen I built and use every day. Nine cover business: numbers, offers, funnels, copy, sales, brand voice, naming and writing. Eight cover building products: UI design, usability, UX laws, landing pages, reverse engineering, and flow charts. The other seventeen are design skills by other authors that I use alongside mine, credited below with their sources and licences.
 
 You never call a skill by name. Ask Claude a normal question and it loads the right skill by itself.
 
@@ -61,6 +61,7 @@ Built from study notes on Alex Hormozi's coaching calls and $100M books, Russell
 | [reverse-engineering-formats](skills/reverse-engineering-formats/SKILL.md) | Decoding undocumented file formats and rebuilding closed app output | "Figure out this binary file format." "Write tests for my decoder." |
 | [clean-room-agents](skills/clean-room-agents/SKILL.md) | Rules for AI agents rebuilding a closed app without copying its code | "Set up rules so my agents can clone this app's file format safely." |
 | [ux-laws](skills/ux-laws/SKILL.md) | 26 laws of UX (Hick, Fitts, Jakob, Miller, Doherty, Gestalt and more) as build rules with numbers and a review check each | "Review this screen against the UX laws." "Why does this form feel slow?" |
+| [excalidraw-flow-chart](skills/excalidraw-flow-chart/SKILL.md) | Turns a step-by-step flow (calls, decisions, loops, database writes) into an Obsidian Excalidraw drawing, with a checker so no line crosses a box. Needs Python 3. | "Draw this function's flow in Excalidraw." "Turn this text flow into a drawing." |
 
 ## Design skills by other authors
 
