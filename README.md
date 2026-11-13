@@ -1,8 +1,8 @@
 # Agent Skills
 
-Thirty-nine skills for Claude. Nineteen I built and use every day. Nine cover business: numbers, offers, funnels, copy, sales, brand voice, naming and writing. Ten cover building products: UI design, usability, UX laws, landing pages, reverse engineering, flow charts, Go style and how review findings are written. The other twenty are skills by other authors that I use alongside mine, credited below with their sources and licences.
+Forty skills for Claude. Twenty I built and use every day. Nine cover business: numbers, offers, funnels, copy, sales, brand voice, naming and writing. Eleven cover building products: UI design and UI review, usability, UX laws, landing pages, reverse engineering, flow charts, Go style and how review findings are written. The other twenty are skills by other authors that I use alongside mine, credited below with their sources and licences.
 
-You almost never call a skill by name. Ask Claude a normal question and it loads the right skill by itself. The one exception is `judge-code`, which only runs when you type `/judge-code`.
+You almost never call a skill by name. Ask Claude a normal question and it loads the right skill by itself. The exceptions are `judge-code` and `ui-review`, which only run when you type `/judge-code` or `/ui-review`.
 
 ## Install
 
@@ -63,6 +63,7 @@ Built from study notes on Alex Hormozi's coaching calls and $100M books, Russell
 | [ux-laws](skills/ux-laws/SKILL.md) | 26 laws of UX (Hick, Fitts, Jakob, Miller, Doherty, Gestalt and more) as build rules with numbers and a review check each | "Review this screen against the UX laws." "Why does this form feel slow?" |
 | [excalidraw-flow-chart](skills/excalidraw-flow-chart/SKILL.md) | Turns a step-by-step flow (calls, decisions, loops, database writes) into an Obsidian Excalidraw drawing, with a checker so no line crosses a box. Needs Python 3. | "Draw this function's flow in Excalidraw." "Turn this text flow into a drawing." |
 | [feynman-findings](skills/feynman-findings/SKILL.md) | How review findings are written: a concrete example first, then how bad it is, when it hits, the fix and its effort, and the file name last. Used by `judge-code`. | "Review this diff and list what's wrong." "Write up these audit results." |
+| [ui-review](skills/ui-review/SKILL.md) | One read-only review of a page or screen: runs `impeccable` critique, the `ux-laws` checklist, `fixing-accessibility` and (for public pages) `fixing-metadata`, then merges them into one list, worst first. Run it with `/ui-review`. | "/ui-review src/app/pricing/page.tsx" |
 | [go-back-code-style](skills/go-back-code-style/SKILL.md) | My house style for one private Go codebase (`go-back`): file layout, naming, logging and error kinds. Useful as a model for writing your own. | "Refactor this Go handler." "Name this function." |
 
 ## Design skills by other authors
