@@ -1,8 +1,8 @@
 # Agent Skills
 
-Thirty-four skills for Claude. Seventeen I built and use every day. Nine cover business: numbers, offers, funnels, copy, sales, brand voice, naming and writing. Eight cover building products: UI design, usability, UX laws, landing pages, reverse engineering, and flow charts. The other seventeen are design skills by other authors that I use alongside mine, credited below with their sources and licences.
+Thirty-nine skills for Claude. Nineteen I built and use every day. Nine cover business: numbers, offers, funnels, copy, sales, brand voice, naming and writing. Ten cover building products: UI design, usability, UX laws, landing pages, reverse engineering, flow charts, Go style and how review findings are written. The other twenty are skills by other authors that I use alongside mine, credited below with their sources and licences.
 
-You never call a skill by name. Ask Claude a normal question and it loads the right skill by itself.
+You almost never call a skill by name. Ask Claude a normal question and it loads the right skill by itself. The one exception is `judge-code`, which only runs when you type `/judge-code`.
 
 ## Install
 
@@ -62,6 +62,8 @@ Built from study notes on Alex Hormozi's coaching calls and $100M books, Russell
 | [clean-room-agents](skills/clean-room-agents/SKILL.md) | Rules for AI agents rebuilding a closed app without copying its code | "Set up rules so my agents can clone this app's file format safely." |
 | [ux-laws](skills/ux-laws/SKILL.md) | 26 laws of UX (Hick, Fitts, Jakob, Miller, Doherty, Gestalt and more) as build rules with numbers and a review check each | "Review this screen against the UX laws." "Why does this form feel slow?" |
 | [excalidraw-flow-chart](skills/excalidraw-flow-chart/SKILL.md) | Turns a step-by-step flow (calls, decisions, loops, database writes) into an Obsidian Excalidraw drawing, with a checker so no line crosses a box. Needs Python 3. | "Draw this function's flow in Excalidraw." "Turn this text flow into a drawing." |
+| [feynman-findings](skills/feynman-findings/SKILL.md) | How review findings are written: a concrete example first, then how bad it is, when it hits, the fix and its effort, and the file name last. Used by `judge-code`. | "Review this diff and list what's wrong." "Write up these audit results." |
+| [go-back-code-style](skills/go-back-code-style/SKILL.md) | My house style for one private Go codebase (`go-back`): file layout, naming, logging and error kinds. Useful as a model for writing your own. | "Refactor this Go handler." "Name this function." |
 
 ## Design skills by other authors
 
@@ -104,7 +106,17 @@ These are not mine. Each folder keeps its original licence file where the source
 | [banner-design](skills/banner-design/SKILL.md) | Social, ad and hero banners | same as above | MIT |
 | [slides](skills/slides/SKILL.md) | HTML presentations with Chart.js | same as above | MIT |
 
+### Code review and explaining
+
+| Skill | What it does | Source | Licence |
+|---|---|---|---|
+| [judge-code](skills/judge-code/SKILL.md) | Very strict maintainability review: hunts for restructurings that delete complexity, files growing past 1,000 lines, and scattered special cases. Run it with `/judge-code`. | [cursor/plugins](https://github.com/cursor/plugins) (`thermo-nuclear-code-quality-review`) | none stated |
+| [feynman-technique](skills/feynman-technique/SKILL.md) | Explain anything the way Feynman would: mechanism before name, one honest analogy, a ladder from beginner to specialist | [guicortei/feynman-technique](https://github.com/guicortei/feynman-technique) | MIT |
+| [feynman-principles](skills/feynman-principles/SKILL.md) | Four tests for whether something is really understood: plain words, how it could be wrong, what breaks if a piece is removed, failure modes | [VittorioRossi/feynman-skills](https://github.com/VittorioRossi/feynman-skills) | none stated |
+
 Changes from the sources:
+
+- `judge-code`: renamed from `thermo-nuclear-code-quality-review`. Adds the four Feynman tests and writes findings in the `feynman-findings` shape; the ranking puts bugs first.
 
 - `ui-ux-pro-max`: script paths point at `~/.claude/skills/ui-ux-pro-max/scripts/` instead of a plugin-only variable.
 - `responsive-craft`: the preview server (`scripts/serve-static.js`) now listens on 127.0.0.1 only, sends no `Access-Control-Allow-Origin: *` header, refuses dotfiles such as `.env` and `.git`, and ignores the query string when finding the file (before this, the preview page always returned 404).
