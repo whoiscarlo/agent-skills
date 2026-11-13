@@ -126,6 +126,16 @@ Nothing else was edited.
 
 If you wrote one of these and want it removed or credited differently, open an issue.
 
+## Other collections worth a look
+
+Not copied here. Install them from their own repos so you get their updates.
+
+| Collection | What's in it | Licence |
+|---|---|---|
+| [wondelai/skills](https://github.com/wondelai/skills) | About 50 skills built from well-known books: customer interviews (*The Mom Test*), jobs to be done, positioning (*Obviously Awesome*), startup metrics, retention, negotiation, clean code, system design. Its `refactoring-ui` has the same folder name as the one here, so installing both replaces one. | MIT |
+| [mastepanoski/claude-skills](https://github.com/mastepanoski/claude-skills) | 14 audits: GDPR, WCAG, Nielsen heuristics, cognitive walkthrough, OWASP LLM Top 10, NIST AI RMF, ISO 42001. The GDPR audit reads your code, schemas and infrastructure files and cites the article for each finding. | MIT |
+| [frhscopex/design-skill-os](https://github.com/frhscopex/design-skill-os) | One long design skill summarising ten graphic design books: typography, colour, logos, branding, layout. | MIT |
+
 ## Test that it works
 
 Ask:
