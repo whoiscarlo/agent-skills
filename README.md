@@ -1,6 +1,6 @@
 # Agent Skills
 
-Forty skills for Claude. Twenty I built and use every day. Nine cover business: numbers, offers, funnels, copy, sales, brand voice, naming and writing. Eleven cover building products: UI design and UI review, usability, UX laws, landing pages, reverse engineering, flow charts, Go style and how review findings are written. The other twenty are skills by other authors that I use alongside mine, credited below with their sources and licences.
+Forty-five skills for Claude. Twenty I built and use every day. Nine cover business: numbers, offers, funnels, copy, sales, brand voice, naming and writing. Eleven cover building products: UI design and UI review, usability, UX laws, landing pages, reverse engineering, flow charts, Go style and how review findings are written. The other twenty-five are skills by other authors that I use alongside mine, credited below with their sources and licences.
 
 You almost never call a skill by name. Ask Claude a normal question and it loads the right skill by itself. The exceptions are `judge-code` and `ui-review`, which only run when you type `/judge-code` or `/ui-review`.
 
@@ -66,9 +66,21 @@ Built from study notes on Alex Hormozi's coaching calls and $100M books, Russell
 | [ui-review](skills/ui-review/SKILL.md) | One read-only review of a page or screen: runs `impeccable` critique, the `ux-laws` checklist, `fixing-accessibility` and (for public pages) `fixing-metadata`, then merges them into one list, worst first. Run it with `/ui-review`. | "/ui-review src/app/pricing/page.tsx" |
 | [go-back-code-style](skills/go-back-code-style/SKILL.md) | My house style for one private Go codebase (`go-back`): file layout, naming, logging and error kinds. Useful as a model for writing your own. | "Refactor this Go handler." "Name this function." |
 
-## Design skills by other authors
+## Skills by other authors
 
 These are not mine. Each folder keeps its original licence file where the source repo has one. All credit goes to the authors; follow the source links for the latest versions.
+
+### Customers, positioning and metrics
+
+All five from [wondelai/skills](https://github.com/wondelai/skills), MIT. Some mention other wondelai skills (such as `hooked-ux`) that are not copied here.
+
+| Skill | What it does | Ask Claude things like |
+|---|---|---|
+| [mom-test](skills/mom-test/SKILL.md) | Customer interviews that don't lead the person: ask about their life and what they did last time, not your idea | "Write questions for five customer interviews." "They said they'd buy it. Do I believe them?" |
+| [jobs-to-be-done](skills/jobs-to-be-done/SKILL.md) | The job a customer hires your product to do, and why they switch to or away from it | "Why do customers pick a competitor?" "Why are people cancelling?" |
+| [obviously-awesome](skills/obviously-awesome/SKILL.md) | Positioning: what customers would use instead, what only you have, who cares most, which category to sit in | "How should we position this?" "Prospects don't get what we do." |
+| [lean-analytics](skills/lean-analytics/SKILL.md) | Which numbers to track for your business type and stage, and which ones only look good | "What metrics should we track?" "Is this dashboard showing anything real?" |
+| [improve-retention](skills/improve-retention/SKILL.md) | Why users sign up and don't come back: activation, onboarding friction, prompts, tiny habits | "Users sign up and never return." "Where's our aha moment?" |
 
 ### Review, polish and fix
 
@@ -132,7 +144,7 @@ Not copied here. Install them from their own repos so you get their updates.
 
 | Collection | What's in it | Licence |
 |---|---|---|
-| [wondelai/skills](https://github.com/wondelai/skills) | About 50 skills built from well-known books: customer interviews (*The Mom Test*), jobs to be done, positioning (*Obviously Awesome*), startup metrics, retention, negotiation, clean code, system design. Its `refactoring-ui` has the same folder name as the one here, so installing both replaces one. | MIT |
+| [wondelai/skills](https://github.com/wondelai/skills) | About 50 skills built from well-known books (five are copied above): customer interviews (*The Mom Test*), jobs to be done, positioning (*Obviously Awesome*), startup metrics, retention, negotiation, clean code, system design. Its `refactoring-ui` has the same folder name as the one here, so installing both replaces one. | MIT |
 | [mastepanoski/claude-skills](https://github.com/mastepanoski/claude-skills) | 14 audits: GDPR, WCAG, Nielsen heuristics, cognitive walkthrough, OWASP LLM Top 10, NIST AI RMF, ISO 42001. The GDPR audit reads your code, schemas and infrastructure files and cites the article for each finding. | MIT |
 | [frhscopex/design-skill-os](https://github.com/frhscopex/design-skill-os) | One long design skill summarising ten graphic design books: typography, colour, logos, branding, layout. | MIT |
 
