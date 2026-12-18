@@ -9,7 +9,7 @@ description: Use when a prospect asks for a discount or says it is too much for 
 
 Moves for the deal itself. Core rule: **never move the price alone.** If price moves, terms move with it. If cash is the problem, change when you get paid before you change what you sell.
 
-Siblings: offer-crafting (building the offer), sales-psychology (objections, proof placement, framing), business-diagnosis (finding the real constraint), lead-gen-funnels (getting leads in).
+Siblings: offers (building the offer), sales-psychology (objections, proof placement, framing), business-diagnosis (finding the real constraint), lead-gen-funnels (getting leads in).
 
 ## Quick reference
 

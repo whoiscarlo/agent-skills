@@ -1,6 +1,6 @@
 # Business Diagnosis Glossary
 
-Trimmed from the author's video study notes. Examples use Laurianne's numbers from "I Do $30M a Year".
+Trimmed from the author's business glossary. Examples use Laurianne's numbers from "I Do $30M a Year".
 
 ## Unit economics
 

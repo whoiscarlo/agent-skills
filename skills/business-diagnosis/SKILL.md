@@ -11,7 +11,7 @@ Find the one number with the most room to move, quantify what moving it is worth
 
 Terms (CAC, LTV, AOV, ROAS, ascension, BNPL) are defined in [glossary.md](glossary.md).
 
-Siblings: designing the offer itself is `offer-crafting`. Building the funnel is `lead-gen-funnels`. Discounts, pricing tiers and negotiation are `closing-deals`. This skill decides which number to work on.
+Siblings: designing the offer itself is `offers`. Building the funnel is `lead-gen-funnels`. Discounts, pricing tiers and negotiation are `closing-deals`. This skill decides which number to work on.
 
 ## Diagnosis procedure
 
@@ -72,27 +72,24 @@ Billing cadence also moves churn. Money Models cites Profitwell data: monthly pl
 
 ## Source notes
 
-From the author's video study notes (Lessons):
+From the author's video study notes (each note's topic folder is shown):
 
-- I Do $30M a Year. Why Does It Feel Unprofitable?
-- Is This Change Worth the 20% Drop?
-- My Newsletter Loses 11% of Subscribers a Month. How Do I Fix Onboarding?
-- Government Caps My Prices. How Do I Grow Margin?
-- My Landscaping Loses Money Until It Snows. What Do I Fix?
-- My Niche Software Has Zero Revenue. How Should I Price It?
-- My Paid Leads Are Low Quality. What Do I Do?
-- Should I Add Qualifiers If My Close Rate Is Low?
-- I Do $400K a Year Coaching. How Do I Get to $2M?
-- I Have 80 Reps. How Do I Get to 200?
-- I'm a Solo Broker Doing $2M. How Do I Get to $8M?
-- Everything I Fix Unravels When I Leave. Why?
-- We're Running Out of Referrals. Where Do Our Next Clients Come From?
-- What Do All 12 of Hormozi's $100M Playbooks Actually Teach?
-- A Focused Fool Beats a Distracted Genius (pick one constraint)
-- keywords (glossary)
+- scaling/I Do $30M a Year. Why Does It Feel Unprofitable?
+- mindset/Is This Change Worth the 20% Drop?
+- marketing/My Newsletter Loses 11% of Subscribers a Month. How Do I Fix Onboarding?
+- offers-and-pricing/Government Caps My Prices. How Do I Grow Margin?
+- scaling/My Landscaping Loses Money Until It Snows. What Do I Fix?
+- offers-and-pricing/My Niche Software Has Zero Revenue. How Should I Price It?
+- marketing/My Paid Leads Are Low Quality. What Do I Do?
+- sales/Should I Add Qualifiers If My Close Rate Is Low?
+- scaling/I Do $400K a Year Coaching. How Do I Get to $2M?
+- scaling/I Have 80 Reps. How Do I Get to 200?
+- scaling/I'm a Solo Broker Doing $2M. How Do I Get to $8M?
+- scaling/Everything I Fix Unravels When I Leave. Why?
+- marketing/We're Running Out of Referrals. Where Do Our Next Clients Come From?
+- hormozi/What Do All 12 of Hormozi's $100M Playbooks Actually Teach?
+- mindset/A Focused Fool Beats a Distracted Genius (pick one constraint)
+- sales/My Founder Hates Calls. Should We Go Low Ticket?
+- glossary.md (glossary)
 
-From the author's video study notes (Sales):
-
-- My Founder Hates Calls. Should We Go Low Ticket?
-
-Supporting math: `Books/Offers and Leads/$100M Money Models - Alex Hormozi.md`.
+Supporting math: `books/offers-and-leads/$100M Money Models - Alex Hormozi.md`.

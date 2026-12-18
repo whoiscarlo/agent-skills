@@ -41,7 +41,7 @@ Built from study notes on Alex Hormozi's coaching calls and $100M books, Russell
 | Skill | Ask Claude things like |
 |---|---|
 | [business-diagnosis](skills/business-diagnosis/SKILL.md) | "Profit feels thin, should I cut ad spend?" "My leads are low quality." "How do I get from $400K to $2M?" |
-| [offer-crafting](skills/offer-crafting/SKILL.md) | "Help me price and package this." "Design a lead magnet." |
+| [offers](skills/offers/SKILL.md) | "Help me price and package this." "Design a lead magnet." "Why isn't this offer selling?" |
 | [lead-gen-funnels](skills/lead-gen-funnels/SKILL.md) | "Build me a funnel for this offer." "Write a follow-up email sequence." |
 | [conversion-copy](skills/conversion-copy/SKILL.md) | "Write a landing page." "Fix this headline." |
 | [sales-psychology](skills/sales-psychology/SKILL.md) | "How do I handle 'it's too expensive'?" "How should I frame this price?" |
@@ -129,6 +129,7 @@ All five from [wondelai/skills](https://github.com/wondelai/skills), MIT. Some m
 
 Changes from the sources:
 
+- `offers`: built on the `offers` skill from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT, licence file kept). My former `offer-crafting` skill (Hormozi's *$100M Offers* and *$100M Money Models*, 2026 field research) is merged into its reference files. It mentions other marketingskills skills (such as `pricing`, `copywriting` and `launch`) that are not copied here.
 - `judge-code`: renamed from `thermo-nuclear-code-quality-review`. Adds the four Feynman tests and writes findings in the `feynman-findings` shape; the ranking puts bugs first.
 
 - `ui-ux-pro-max`: script paths point at `~/.claude/skills/ui-ux-pro-max/scripts/` instead of a plugin-only variable.

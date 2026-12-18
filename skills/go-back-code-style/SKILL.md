@@ -145,11 +145,18 @@ Length is not the test. `getHeldOrSessionAssets` in accounts is 171 lines and is
 correct, because it is one query, one scan loop, one dedupe. Branching is the
 test. If you cannot say what the function does in one verb phrase, split it.
 
-## No test files left behind
+## Test files: kept for the Peek pipeline, not left behind elsewhere
 
-Do not leave `_test.go` files in this repo. Verify with `go vet`, `go build`, or
-a throwaway program outside the repo. If a test file was written to check
-something, delete it before finishing.
+**Peek pipeline code keeps its tests** (owner, 2026-11-24). That is
+`pkg/peek/pipeline`, `cmd/peek/pipeline` and the pipeline's tools such as
+`cmd/peek/check-validator`. Add one small test when a change has logic (a
+branch, a loop, a parser) that no test covers, and leave it in the repo. The
+reason: a daily job now changes this code, and something has to catch a
+mistake.
+
+Everywhere else, do not leave `_test.go` files in this repo. Verify with
+`go vet`, `go build`, or a throwaway program outside the repo. If a test file
+was written to check something, delete it before finishing.
 
 ## Check a precondition once, then pass the value down
 
